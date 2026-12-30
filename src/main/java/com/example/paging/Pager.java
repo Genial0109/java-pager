@@ -12,7 +12,8 @@ public final class Pager {
         return total / perPage;
     }
 
-    public static int firstIndex(int page, int perPage) {
+    public static int firstIndex(int page, int perPage)
+    {
         return (page - 1) * perPage;
     }
 }

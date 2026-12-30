@@ -9,7 +9,7 @@ public final class Pager {
         if (perPage <= 0) {
             throw new IllegalArgumentException("perPage must be positive");
         }
-        return total / perPage;
+        return total > perPage && total % perPage != 0 ? total / perPage + 1 : total / perPage;
     }
 
     public static int firstIndex(int page, int perPage) {

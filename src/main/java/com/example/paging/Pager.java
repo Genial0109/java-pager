@@ -4,15 +4,15 @@ public final class Pager {
     private Pager() {
     }
 
-    /** Number of pages needed to show `total` items, `perPage` on each page. */
-    public static int totalPages(int total, int perPage) {
-        if (perPage <= 0) {
-            throw new IllegalArgumentException("perPage must be positive");
+    /** Number of pages needed to show `total` items, `pageSize` on each page. */
+    public static int totalPages(int total, int pageSize) {
+        if (pageSize <= 0) {
+            throw new IllegalArgumentException("pageSize must be positive");
         }
-        return total / perPage;
+        return total / pageSize;
     }
 
-    public static int firstIndex(int page, int perPage) {
-        return (page - 1) * perPage;
+    public static int firstIndex(int page, int pageSize) {
+        return (page - 1) * pageSize;
     }
 }

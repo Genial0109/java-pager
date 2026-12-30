@@ -7,3 +7,5 @@ Used in the nightly reporting job. The main code is in `src/main/java/com/exampl
 ```
 mvn -q test
 ```
+
+![logo](docs/logo.png)

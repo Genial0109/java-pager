@@ -21,4 +21,9 @@ class PagerTest {
     void badPerPage() {
         assertThrows(IllegalArgumentException.class, () -> Pager.totalPages(1, 0));
     }
+
+@Test
+void partialLastPage() {
+    assertEquals(3, Pager.totalPages(11, 5));
+}
 }
